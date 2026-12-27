@@ -20,6 +20,18 @@ A simple expense tracking application built with Python, Flask, and SQLite.
 - HTML, CSS, JavaScript
 - Pytest
 
+## Project Structure
+
+```text
+spendly/
+├── database/       # Database setup and queries
+├── static/         # CSS, JavaScript and static assets
+├── templates/      # HTML templates
+├── tests/          # Automated tests
+├── app.py          # Flask application and routes
+└── requirements.txt
+```
+
 ## Getting Started
 
 ### 1. Clone the repository
@@ -61,7 +73,3 @@ python -m pytest -q
 Contributions, bug reports, and suggestions are welcome.
 
 Please test your changes before submitting a pull request.
-
-## License
-
-See the repository for licensing information.
